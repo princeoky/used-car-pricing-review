@@ -1,5 +1,5 @@
 __pycache__/
 .pytest_cache/
-pricing_review.csv
-inventory.csv
-comparables.csv
+/pricing_review.csv
+/inventory.csv
+/comparables.csv
