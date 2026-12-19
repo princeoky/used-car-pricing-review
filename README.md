@@ -2,7 +2,9 @@
 
 A Streamlit web app that helps a used-car dealership manager decide which vehicles to review for a price change. It compares each car's asking price to similar listings, ranks the inventory, explains each result in plain English, and exports the ranked report as a CSV.
 
-The pricing logic comes from [used_car_pricing.ipynb](used_car_pricing.ipynb).
+**Explore the code:** [Python pricing logic](pricing.py) · [Streamlit app code](app.py) · [Original notebook](used_car_pricing.ipynb)
+
+**Try the app locally:** Follow the instructions below. The app opens with sample data, so you can explore the results without uploading files.
 
 ## Run the app
 
