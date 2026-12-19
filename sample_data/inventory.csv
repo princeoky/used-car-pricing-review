@@ -1,0 +1,4 @@
+stock_id,make,model,trim,year,mileage,asking_price,days_on_lot
+B001,BMW,3 Series,M340i,2021,41000,43500,62
+G001,Genesis,G70,3.3T,2022,32000,32900,24
+A001,Audi,A4,S line,2022,29000,32000,68
